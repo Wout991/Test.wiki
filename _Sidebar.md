@@ -1,8 +1,8 @@
 **Index**
 
-* Dieren
-- [[Samie de kat|Samie de kat]]
-- [[Samie de hond|Samie de hond]]
+- Dieren
+ - [[Samie de kat|Samie de kat]]
+ - [[Samie de hond|Samie de hond]]
 
 * **Tutorial**
   - [[Overview|Home]]
